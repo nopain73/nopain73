@@ -1,0 +1,1227 @@
+{
+  "schema": 1,
+  "skills": {
+    "lzheng-fitness-plan": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "ba19a0e3d3b1b0d4c5a5ca33fb540eff4ccd16b454423c9605aa52f9e5e0f4c0",
+      "files": {
+        "SKILL.md": {
+          "sha256": "25c672a6efa976d45fa708c3d67f9c1b21a70b8fbda31c44989aa1ef813ef94c",
+          "size": 15731
+        },
+        "agents/openai.yaml": {
+          "sha256": "8ed65edd61734c3a968427f199fbf2b031d7cdc12a29d6888df3fd8f5c480599",
+          "size": 363
+        },
+        "assets/fitness-plan-template.html": {
+          "sha256": "8bfd53cc1129df4cad7833fbae2958bb14822659bcdc669450fe25552426d896",
+          "size": 13041
+        },
+        "assets/header-lineart.png": {
+          "sha256": "ac8ec121a180592199a9dc37a3662d4e5ac6455f3e231d090eb7558386346e0b",
+          "size": 1475700
+        },
+        "references/evidence-base.md": {
+          "sha256": "9ada2e4f609d675e9b29166873767baf63efc7132b1a0524e0ca60dfe041a879",
+          "size": 2155
+        },
+        "references/exercise-selection.md": {
+          "sha256": "2224c2a408afa7749e7ceec038b155d6c66a797e61396379da61c54ad33af567",
+          "size": 3393
+        },
+        "references/fitness-ui-contract.md": {
+          "sha256": "c7e7a4bc8e8400d9b60af1eda030e07181d39ccc9086acd6591ac503f797e07a",
+          "size": 2255
+        },
+        "references/html-output-spec.md": {
+          "sha256": "61af986faf6ecd9127563bbc46ee8d3d5832aea407edf228a731012494db86f0",
+          "size": 2994
+        },
+        "references/intake-and-state-snapshot.md": {
+          "sha256": "d20f5c9715ef483d3b10f2e4692f465bd7aeb42c95204679963c1a17878392af",
+          "size": 2946
+        },
+        "references/knowledge-routing.md": {
+          "sha256": "f68789172a23e3ec351cc55cda0db8eac73978df34b0806387d8c37e2a51a395",
+          "size": 2432
+        },
+        "references/plan-contract.example.json": {
+          "sha256": "2a717f886dcd5b08fe6322f11b4e4e718416c8a01e3e1d37a9357c261819dff9",
+          "size": 11723
+        },
+        "references/plan-contract.md": {
+          "sha256": "2712f012ebdb2436d3622f5a9c8b215d05573be348b3be45b10df6cf315c2eef",
+          "size": 8975
+        },
+        "references/program-design.md": {
+          "sha256": "4227eb8cb2e850262658921287fcb2c1f7eeafb6001331f60d2ef42e177b571a",
+          "size": 3912
+        },
+        "references/trainee-classification.md": {
+          "sha256": "469789d48ac31537955e1fd24a130fd23d1f5677a76fe0d1b65ee7cf16e7eb0c",
+          "size": 2615
+        },
+        "references/training-progression-protocol.md": {
+          "sha256": "d4806f0f40f3453f396d457586871c39ecd5ca03f8ddaef13eada8a3d19a25e8",
+          "size": 20880
+        },
+        "scripts/audit_html_plan.py": {
+          "sha256": "0edaaf2948b03a51ca513e28926ff47fcbc20cbb7f180ca21eab7260cd36275e",
+          "size": 4379
+        },
+        "scripts/render_fitness_plan.py": {
+          "sha256": "b880eabde2821b65a4d4a6bf0ffcd6b95ff2cd0ee6b781d4f350f2964491e28a",
+          "size": 18037
+        },
+        "scripts/validate_plan.py": {
+          "sha256": "fbd6ef8a705a63243b69124b5eaa3b327243c18dfc8bd3f56a2c7743adb40dd2",
+          "size": 21956
+        }
+      },
+      "backup": null
+    },
+    "lzheng-training-return": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "6e50df36751d96011feabf7417cf9c02680a9a588be079088b5aed81f5ef4abb",
+      "files": {
+        "SKILL.md": {
+          "sha256": "a255226a8100bd3654fb0bb91cb5d6efe9f529570d80ff15e5a1bc27963e5275",
+          "size": 9140
+        },
+        "agents/openai.yaml": {
+          "sha256": "cfbbfcdc49be000ae60ed70eb5af9e52721b5bc4c52b0670eca21f3e1393f56c",
+          "size": 298
+        },
+        "references/evidence-base.md": {
+          "sha256": "3f60bf6f04575216c0ae0cf555022db3e025d06b5feb96a783342f110476b876",
+          "size": 1652
+        },
+        "references/knowledge-routing.md": {
+          "sha256": "96658403b23b64aecc55819cc1133b752911efbf3ab364dc12c60d4cd868bb09",
+          "size": 1303
+        },
+        "references/return-card-spec.md": {
+          "sha256": "5de2ae7a31e0f32ad5858cab548aec539430e8273230ce796832489b5c2210cc",
+          "size": 1858
+        },
+        "references/return-workflow.md": {
+          "sha256": "b256379cffe57514884aadf1e927c3dca6d971880df452ae4da9ab6b2a789f90",
+          "size": 3054
+        },
+        "references/training-progression-protocol.md": {
+          "sha256": "d4806f0f40f3453f396d457586871c39ecd5ca03f8ddaef13eada8a3d19a25e8",
+          "size": 20880
+        }
+      },
+      "backup": null
+    },
+    "lzheng-strength-cycle-planner": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "d7a211a10908553179f242ff24059b9b19a1f1ae5bc2256c752875520fc4aaf8",
+      "files": {
+        "SKILL.md": {
+          "sha256": "d963052d6e58214c25b138337309ddeaa6c1528ba32a1a8cc0285b62ea05d144",
+          "size": 14936
+        },
+        "agents/openai.yaml": {
+          "sha256": "2ce5a29e01bd79a7120e52ee4caaea19c8186f18ddd44c2447c674910968d369",
+          "size": 353
+        },
+        "assets/header-lineart.png": {
+          "sha256": "ac8ec121a180592199a9dc37a3662d4e5ac6455f3e231d090eb7558386346e0b",
+          "size": 1475700
+        },
+        "assets/strength-cycle-template.html": {
+          "sha256": "04c1168ab4d75df80eacf1052cee976b2c85e9de331f60a01bc98506bc39e55e",
+          "size": 6114
+        },
+        "references/cycle-design-rules.md": {
+          "sha256": "bbf47cf90b3292e112e9bdd9aae508e593ac1dc52d9408c7cff88fb1dff31c3b",
+          "size": 7410
+        },
+        "references/cycle-html-contract.md": {
+          "sha256": "ae4d434f193fc0b7b6783362c1f974450d8032cbaba67f044cf0b7eb7c4b7518",
+          "size": 4728
+        },
+        "references/evidence-base.md": {
+          "sha256": "3f60bf6f04575216c0ae0cf555022db3e025d06b5feb96a783342f110476b876",
+          "size": 1652
+        },
+        "references/output-spec.md": {
+          "sha256": "aa07d813f560434d5f602ab2e3268c3d0c26e62d356f25cfc8156d55abf76cb2",
+          "size": 5608
+        },
+        "references/training-plan-website-spec.md": {
+          "sha256": "894bf9167c4bbf9b8b5d72c3c796c7b571e291c6baf04cd70b406e8c22b2c8c3",
+          "size": 6376
+        },
+        "references/training-progression-protocol.md": {
+          "sha256": "d4806f0f40f3453f396d457586871c39ecd5ca03f8ddaef13eada8a3d19a25e8",
+          "size": 20880
+        },
+        "scripts/inline_html_image.py": {
+          "sha256": "f3b76dc7cb1e34df8c3fbf34114db1ec722c7cfbeb6b4ec181a70b4f35fa4a26",
+          "size": 1311
+        },
+        "scripts/render_strength_cycle_html.py": {
+          "sha256": "9774354c1dfcec1913babb54626a127ce7f8a16e332bbe584d065639784a0c5f",
+          "size": 15351
+        }
+      },
+      "backup": null
+    },
+    "lzheng-strength-training-review": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "16aafce9d5913c5e632b32c17861de4b37c91fc35204faabfafbf645ac6bc9e3",
+      "files": {
+        "SKILL.md": {
+          "sha256": "e0c3f1c34a6ddb02d226e7fd86fc01b3a4cfb0d26564ae4113ff0c377dbb44c7",
+          "size": 11617
+        },
+        "agents/openai.yaml": {
+          "sha256": "407f25df78ae3d4c34e8e771dcebf47dbddb81c18893e5169afeefedc9c57caf",
+          "size": 328
+        },
+        "references/evidence-base.md": {
+          "sha256": "3f60bf6f04575216c0ae0cf555022db3e025d06b5feb96a783342f110476b876",
+          "size": 1652
+        },
+        "references/local-review-record-spec.md": {
+          "sha256": "5aa5766c95bf0d7d9d14f8217bf5eb34df1e69c4e7b3b99517428c9f92b7301f",
+          "size": 2399
+        },
+        "references/lzheng-cycle-adjustment-rules.md": {
+          "sha256": "a4bb236b886b17e61766d82d1307c1b9a203eb9015f2c4fbb72df4461d94532d",
+          "size": 7261
+        },
+        "references/review-output-spec.md": {
+          "sha256": "f3507955ad6154720d4b00b6031dfc5594fcaa526809c5421335d8df23d4a218",
+          "size": 2704
+        },
+        "references/rolling-review-rules.md": {
+          "sha256": "2d8a8c5bdb35ca9bdef786e27338c9b688a2fbbc3a60d06cd8324cf8c3de42b9",
+          "size": 3902
+        },
+        "references/training-progression-protocol.md": {
+          "sha256": "d4806f0f40f3453f396d457586871c39ecd5ca03f8ddaef13eada8a3d19a25e8",
+          "size": 20880
+        },
+        "references/weekly-review-rules.md": {
+          "sha256": "e9506e2bf9195d33542a6ff6047ac44121e2ac9461cf894d7fd7de3ff4162701",
+          "size": 3478
+        },
+        "references/weekly-review-template.md": {
+          "sha256": "4b18e7d36f67f76425ae65fac6f5bf35d9132ed666a7a779ee5394f43e2ea0c0",
+          "size": 2637
+        }
+      },
+      "backup": null
+    },
+    "lzheng-training-expert-library": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "f3e824dbf1705407bc5faed95a7b25203e171095cbd2cfa13924dae53aa3b049",
+      "files": {
+        "SKILL.md": {
+          "sha256": "d27b206f0b623806a0906a7bb241cde27e36c287cfc45bae1b57c541bca023c6",
+          "size": 2720
+        },
+        "agents/openai.yaml": {
+          "sha256": "52ca0b71957fae20c09eee1900025fbe641c50be50fa39102c76e911469a9ed0",
+          "size": 363
+        },
+        "references/expert-output-protocol.md": {
+          "sha256": "9a7c646f5f9a5a3a82e0ee73ec78513a63b8a03df9394fd21a7b84325618f179",
+          "size": 515
+        },
+        "references/expert-registry.json": {
+          "sha256": "eb6d75e23b1c232684495f883a9889b47b4eea4925b3e2b2db31f5602f04c779",
+          "size": 4829
+        },
+        "references/expert-selection-contract.md": {
+          "sha256": "90fe4c8b1b6b1d25f5e8e63f606de97444f574a75ff3bf0a09d04d8f26de5aa2",
+          "size": 1919
+        },
+        "references/experts/alan-aragon-flexible-dieting/00-专家总入口.md": {
+          "sha256": "10303b453771c8532538dc7e0bafbea6ac8cc773d5ed1fe71ccdada161da448b",
+          "size": 1663
+        },
+        "references/experts/alan-aragon-flexible-dieting/00-立项与来源核验.md": {
+          "sha256": "56021e5d38b9a4771dda54a838f5b95b20f9e787c204452827c3f71aef0e8d7b",
+          "size": 1465
+        },
+        "references/experts/alan-aragon-flexible-dieting/01-全书覆盖矩阵.md": {
+          "sha256": "753f12758c89ec90e7514b3508dd20fcf68e5a9be38580fec5458c5835b673a0",
+          "size": 1697
+        },
+        "references/experts/alan-aragon-flexible-dieting/02-营养决策框架.md": {
+          "sha256": "aaeb37c02f4c32d670f090a01cdbe31bd81f9f6fb43fefc81fef93b4d16e78d5",
+          "size": 1515
+        },
+        "references/experts/alan-aragon-flexible-dieting/03-边界与冲突处理.md": {
+          "sha256": "d7549c6feb8ae7b796b66c7b2716b537cea0a4137bb724150e18d4742846a9eb",
+          "size": 1098
+        },
+        "references/experts/alan-aragon-flexible-dieting/04-问题路由表.md": {
+          "sha256": "8ea09c9eba73fd9d73418913b8bdea98f5f5861074c7f12f185ebc13aa7e1de9",
+          "size": 2247
+        },
+        "references/experts/alan-aragon-flexible-dieting/05-主系统接入参考.md": {
+          "sha256": "affce32e713e1f7040c01a617e967c777cdd7d4d84b56f00b22e48df50cf3f81",
+          "size": 1422
+        },
+        "references/experts/alan-aragon-flexible-dieting/06-测试与遗漏审计.md": {
+          "sha256": "5438692e38376c0c455f34882c5c3c087574a938f8022aacdde11d95623675db",
+          "size": 1768
+        },
+        "references/experts/alan-aragon-flexible-dieting/PUBLIC-SOURCE-BOUNDARY.md": {
+          "sha256": "31b15e0652b29cfd916ac7da4d5d15e61b475872f05f636e80e4c2609cfecfd6",
+          "size": 650
+        },
+        "references/experts/alan-aragon-flexible-dieting/module.json": {
+          "sha256": "7d1ee6931ffb47792c359586dccd90bbfef59319505c5467e1ed642b91e1bd3b",
+          "size": 624
+        },
+        "references/experts/alan-aragon-flexible-dieting/知识卡/01-灵活控制不是放任.md": {
+          "sha256": "d48f86153ad1630146b4e0adec86a8b114042bed726105f80b1c8aa14eede1fc",
+          "size": 1064
+        },
+        "references/experts/alan-aragon-flexible-dieting/知识卡/02-先校验证据再调整饮食.md": {
+          "sha256": "c698e77380444fc9dc572b4d626848557eef5a051bf322f0aedc5e6a19801942",
+          "size": 1117
+        },
+        "references/experts/alan-aragon-flexible-dieting/知识卡/03-蛋白质先看全天总量.md": {
+          "sha256": "78036998e765748abe74f1e2b5c09f187cb5dd40a99701d6b4e22b95369bdbb1",
+          "size": 1144
+        },
+        "references/experts/alan-aragon-flexible-dieting/知识卡/04-碳水按训练需求与偏好分配.md": {
+          "sha256": "5f2565c48664101e663443b3b14a202b5953bb51a73d3cf9556f41d4f303787a",
+          "size": 1094
+        },
+        "references/experts/alan-aragon-flexible-dieting/知识卡/05-脂肪满足健康与可持续底线.md": {
+          "sha256": "c129c9d98ec393bcb8f841ef6d252427c24dae2dd625e55c93cfbc4ee512fbf3",
+          "size": 1036
+        },
+        "references/experts/alan-aragon-flexible-dieting/知识卡/06-补剂只做小幅性能优化.md": {
+          "sha256": "7c25679bba798b01c1dbc123cb6e6e0de96b76cc63b76311f4ae5ef181ded2ed",
+          "size": 1025
+        },
+        "references/experts/alan-aragon-flexible-dieting/知识卡/07-从目标到热量与宏量.md": {
+          "sha256": "b879c7cb5a5c5457d0f318d5bdcd3f138930fa25f8057542f5795c5ea4c8013b",
+          "size": 1188
+        },
+        "references/experts/alan-aragon-flexible-dieting/知识卡/08-依从性是饮食方案的硬约束.md": {
+          "sha256": "0701ca4b11a340c041f41518eeba5178c4ae61b9a54ad0b2b88d18cd9a220356",
+          "size": 959
+        },
+        "references/experts/alan-aragon-flexible-dieting/知识卡/09-维持与退出追踪也是能力.md": {
+          "sha256": "753c05ec470c7e7272180059a7de5a8dcab166043ceb63269bae07c6f33fa3c5",
+          "size": 1100
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/00-专家总入口.md": {
+          "sha256": "2728d8c1f2778e6404051a68409bf24699eddec64dbc4490d17f3570f2fb3b82",
+          "size": 1598
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/00-立项与来源核验.md": {
+          "sha256": "15f01c4ca70955b9be02814d0575ed1d8424e3a3d46c79a4432f9ca133b4860d",
+          "size": 5146
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/01-全书覆盖矩阵.md": {
+          "sha256": "51070bbf0f5fc1e27d63b172a7b017cf403b18f30e52ced5b0420163b47715d2",
+          "size": 1605
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/03-跨章决策与边界.md": {
+          "sha256": "1814f1693f127b4c8b7815e0d9f9f5bdf611191b957c2c00bdb651f23d46de92",
+          "size": 2088
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/04-问题路由表.md": {
+          "sha256": "6bed8277621127cdaaf27b07bdd6757da7c26b89229c88aa134433ce97ce49aa",
+          "size": 2300
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/05-主系统接入参考.md": {
+          "sha256": "82ee224561645edf0ad1f339b4f95e6d44fdbe5183612364067a1b2b7ba4c66d",
+          "size": 1824
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/06-测试与遗漏审计.md": {
+          "sha256": "356356c1120c7f2c03048910ff19ae6a244a7cc268a58aa141f31d903ef072ca",
+          "size": 1538
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/PUBLIC-SOURCE-BOUNDARY.md": {
+          "sha256": "e3edd1bcaee9da31155ca049c38f3f1496ef3405ad6667faa2b6301082348406",
+          "size": 693
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/module.json": {
+          "sha256": "0c211d9d359ecef12f0aa56ddbb935eb18def7a2d613721db10c57d7e70c92b6",
+          "size": 666
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/知识卡/01-训练应激与适应.md": {
+          "sha256": "fb7fcd710b5e53b79b368fd9e40d919d8f83af3a0d87b639a161c2b01df78407",
+          "size": 1930
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/知识卡/02-肌肥大机制与损伤边界.md": {
+          "sha256": "35082dc8ec9a75eaa2f163a3933037cbb6883a5973e831ff79e0f1a4446803a9",
+          "size": 2143
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/知识卡/03-如何测量真实肌肉增长.md": {
+          "sha256": "b16c3fec885cc6766953033a54e9c366674069e7d15562fd0b803048108325a6",
+          "size": 1809
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/知识卡/04-训练变量的增肌取舍.md": {
+          "sha256": "2a5b64d2ae1227224cf1a05c8ec8cd738f05871af4ff4de96d5efe910f3f9b87",
+          "size": 2764
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/知识卡/05-高级方法的成本收益.md": {
+          "sha256": "08c0226ecc468dcbddacaaf9414333f66aa7780d637266c872470c22da0e6a73",
+          "size": 1967
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/知识卡/06-有氧与增肌并行.md": {
+          "sha256": "dcfde117f02e228fb38d8a1acdf4052a8ac9527450e9ff8248d2de577aa77ea5",
+          "size": 2036
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/知识卡/07-个体差异与可控变量.md": {
+          "sha256": "6660bd6e06ecf049a995c30a724dbf646eafc9aff3c2da45887df37f44463d55",
+          "size": 1905
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/知识卡/08-最大化增肌的计划设计.md": {
+          "sha256": "5d8fac0f4f86225e8817473a02032960828f554075e223e4138ffb001c3195da",
+          "size": 2120
+        },
+        "references/experts/brad-schoenfeld-hypertrophy/知识卡/09-增肌营养的优先级.md": {
+          "sha256": "18baad50b26ba3174d5b6d64d31acfdb3642cf189c039f1c8e7c6e170ab8f5ef",
+          "size": 2263
+        },
+        "references/experts/brukner-khan-return-to-sport/00-专家总入口.md": {
+          "sha256": "9b205ea2c2d9e81a7db67d7abaf1a0aea71994d9b682a1b0c1fe4b1144af2304",
+          "size": 2186
+        },
+        "references/experts/brukner-khan-return-to-sport/00-立项与来源核验.md": {
+          "sha256": "1d22ad772501885ef324967bd75ae22481a74ec0f4e0c337b475e4c47cd6c243",
+          "size": 3082
+        },
+        "references/experts/brukner-khan-return-to-sport/01-全书覆盖矩阵.md": {
+          "sha256": "80a99c28febd057cbf1363dff2d1d87f0eea2ab970ad73edade7b536d2d3595b",
+          "size": 8894
+        },
+        "references/experts/brukner-khan-return-to-sport/02-康复与返场判断框架.md": {
+          "sha256": "7ca2af95fa47ccfc1f9f0118eb0c14c39a8819d15f9fe243885b89cd6a24f099",
+          "size": 2480
+        },
+        "references/experts/brukner-khan-return-to-sport/03-边界与冲突处理.md": {
+          "sha256": "29d3c8896f95810350c4b8cbeffc9072cd9f8d1b26b252f48facbce1c1f91cc3",
+          "size": 1554
+        },
+        "references/experts/brukner-khan-return-to-sport/04-问题路由表.md": {
+          "sha256": "1407edb6a1f5d33af6ff2c0b1bce9d8954947cdca525a725904c7efe9c6b1e7d",
+          "size": 2738
+        },
+        "references/experts/brukner-khan-return-to-sport/05-主系统接入参考.md": {
+          "sha256": "a9a0c732533bbf3b6d080645f1b60f150d0a565d81399827ca02f386efd699a6",
+          "size": 1484
+        },
+        "references/experts/brukner-khan-return-to-sport/06-测试与遗漏审计.md": {
+          "sha256": "66ace6be0a5aa16a138dc47b20e6972c1238d2c86324f329110da9cfce3318d6",
+          "size": 2016
+        },
+        "references/experts/brukner-khan-return-to-sport/PUBLIC-SOURCE-BOUNDARY.md": {
+          "sha256": "142b8ce46aeca7f67de29cde183725591edc7aaeb65ebc20cfb8dbc68daaea29",
+          "size": 720
+        },
+        "references/experts/brukner-khan-return-to-sport/module.json": {
+          "sha256": "c62e73a535e42f3898f38371ab5186ca1edbac108fa405f7abcbf976bdfc1112",
+          "size": 699
+        },
+        "references/experts/brukner-khan-return-to-sport/知识卡/01-疼痛不是可自行诊断的伤病标签.md": {
+          "sha256": "8409637958b04961546013c57945212c7f92c7ef8e65be8241958267a36d8eac",
+          "size": 1207
+        },
+        "references/experts/brukner-khan-return-to-sport/知识卡/02-急性与过度使用伤病的负荷逻辑.md": {
+          "sha256": "c070a12d147d9a0e7bc90f2a10ba8d4c710d12a2cdadab65c7dc7e38e49671b5",
+          "size": 1275
+        },
+        "references/experts/brukner-khan-return-to-sport/知识卡/03-康复从功能缺口而不是固定天数开始.md": {
+          "sha256": "c76c7f7a738f3db75bbc0fc25bbabe892c736dfca313e261d375af212ba4402b",
+          "size": 1268
+        },
+        "references/experts/brukner-khan-return-to-sport/知识卡/04-返场必须通过逐级功能验证.md": {
+          "sha256": "56e10ca0d672502ff95b08e1d09c8e53d073d5b6e2d2dce1c0540319c2635a51",
+          "size": 1259
+        },
+        "references/experts/brukner-khan-return-to-sport/知识卡/05-区域症状只能指导提问不能自我确诊.md": {
+          "sha256": "80adf6e8a6a6928de70a9097028774dab22d337d16510a6d369a1600a133e8f4",
+          "size": 1261
+        },
+        "references/experts/brukner-khan-return-to-sport/知识卡/06-特殊人群与医学症状先提高安全门槛.md": {
+          "sha256": "0fdb1102720f174daa75fb13d493e35642bb2e0850a6efe217c734bad0c5ba54",
+          "size": 1198
+        },
+        "references/experts/brukner-khan-return-to-sport/知识卡/07-长期症状要重建问题而非不断加码治疗.md": {
+          "sha256": "d4a654026819c421433a9450ecad79af293fa302a47ce1b9b61febbb32795cae",
+          "size": 1202
+        },
+        "references/experts/brukner-khan-return-to-sport/知识卡/08-二级预防把训练负荷恢复与沟通接起来.md": {
+          "sha256": "e7c58bcdb0c9c4c654d5070de0244030d14147d1f6207dd516a1301af8f89959",
+          "size": 1143
+        },
+        "references/experts/dan-john-intervention-easy-strength/00-专家总入口.md": {
+          "sha256": "824ce8d2134c8a4287226abfee8391786fffeb5ac6a7d9fb10d7bf15b8480ae9",
+          "size": 2523
+        },
+        "references/experts/dan-john-intervention-easy-strength/01-来源档与总表.md": {
+          "sha256": "ae40aa968affac681003aa438fc447d1ed26d64f8fc8acb460995d85f883c6d7",
+          "size": 2425
+        },
+        "references/experts/dan-john-intervention-easy-strength/02-来源覆盖矩阵.md": {
+          "sha256": "7abd9fe9d9fd7ac8be9482c8a9dcfd23a9125ad31f7313146982ff7d918ffd34",
+          "size": 1684
+        },
+        "references/experts/dan-john-intervention-easy-strength/03-框架模型与判断方法.md": {
+          "sha256": "5945d2983ab19304be882c73acd9fd232b9036bfbdba1f5e0e068e0883243da1",
+          "size": 2701
+        },
+        "references/experts/dan-john-intervention-easy-strength/04-重点问题与信息门槛.md": {
+          "sha256": "3f76e250f08888e838df020c21287292b7b000459d9bfa5a602077fb926287f8",
+          "size": 2189
+        },
+        "references/experts/dan-john-intervention-easy-strength/05-内部问题映射.md": {
+          "sha256": "c80ef602a719860ce74b33bade613a7cbacfbb1624acc081bd234fb0e08f80f0",
+          "size": 1788
+        },
+        "references/experts/dan-john-intervention-easy-strength/06-与现有训练专家的职责边界.md": {
+          "sha256": "19bd3b2adece65ae46e0fb64a9eb0ba641fa6dc70a36a8cd05ff02d438319a94",
+          "size": 1364
+        },
+        "references/experts/dan-john-intervention-easy-strength/07-测试与遗漏审计.md": {
+          "sha256": "8052f9a4bf9bcb5f45a7b5697796bce317e8a0c12241163e1ffdd95f8d542e12",
+          "size": 1685
+        },
+        "references/experts/dan-john-intervention-easy-strength/PUBLIC-SOURCE-BOUNDARY.md": {
+          "sha256": "6df473d0886e2fefc192c78226c4e2d4197c739019d82a9ee3741c87708068f8",
+          "size": 708
+        },
+        "references/experts/dan-john-intervention-easy-strength/module.json": {
+          "sha256": "49706b5c81fd5f6942c7b52b8623f13cae0034c5bb55ebe8bf1035ad6d58b974",
+          "size": 689
+        },
+        "references/experts/dan-john-intervention-easy-strength/knowledge/01-先诊断再干预：Point A、目标与缺口.md": {
+          "sha256": "3c71a93674e2aed93ddd74ad1617929c87fe9d2e2dba29196c018e5cfdf3d509",
+          "size": 2261
+        },
+        "references/experts/dan-john-intervention-easy-strength/knowledge/02-从缺口到最小纠正：运动模式、质量与回退.md": {
+          "sha256": "2551fb104852efd4e9fa5ae2ff0bda70048057db59a74cc849f48264da5a95a2",
+          "size": 2376
+        },
+        "references/experts/dan-john-intervention-easy-strength/knowledge/03-长期训练的两种模式：Park Bench、Bus Bench 与掌握.md": {
+          "sha256": "0214e1157db4d671615356bf549212bd9920cded6ce6d36865cfe3953f0a310e",
+          "size": 2222
+        },
+        "references/experts/dan-john-intervention-easy-strength/knowledge/04-Easy Strength：低疲劳重复、渐进与变化.md": {
+          "sha256": "407869706cbd386aba819bac398682f4e7dfe8cd719cdfb2a919d7a75deaf0f9",
+          "size": 2566
+        },
+        "references/experts/dan-john-intervention-easy-strength/knowledge/README.md": {
+          "sha256": "12fc21ac3b409aafea624b1aa1db4399766e06d053ae9c838920f09a41db6df9",
+          "size": 860
+        },
+        "references/experts/eric-helms-training-pyramid/00-专家总入口.md": {
+          "sha256": "fd674a1575be6776a5d5b002a7c92cc7d7949d35afb3175b807d0c0b01b13a29",
+          "size": 2149
+        },
+        "references/experts/eric-helms-training-pyramid/01-全书覆盖矩阵.md": {
+          "sha256": "90255b2afe83ca6a04fbffcfac94a647bfbeebee3a6eb34fd42c9c3dc54ab81e",
+          "size": 38281
+        },
+        "references/experts/eric-helms-training-pyramid/02-框架模型总表.md": {
+          "sha256": "cc707708176311c21206625064a30829dec41847208dac6336f7a94c146f17b2",
+          "size": 5908
+        },
+        "references/experts/eric-helms-training-pyramid/03-判断方法与决策树.md": {
+          "sha256": "dfb3ef8303df3e18d1cfc0420c13e9e480e5c3d9a6e512ea62fdeaffca922602",
+          "size": 3193
+        },
+        "references/experts/eric-helms-training-pyramid/04-重点问题库.md": {
+          "sha256": "c760e92a4954a53efd3efa638a2c79be153e5df4ad60c4a145a9001feaba0165",
+          "size": 2746
+        },
+        "references/experts/eric-helms-training-pyramid/05-问题路由表.md": {
+          "sha256": "f082d0767200856f574988e1d2151b50a2c8a9eb5168ddf24a5f534ba099c252",
+          "size": 8296
+        },
+        "references/experts/eric-helms-training-pyramid/06-专家回答协议.md": {
+          "sha256": "97747b042eb2870e2042e2eee71e29b7530d8c9497fc5f57bcea0d10b45bc9ff",
+          "size": 1369
+        },
+        "references/experts/eric-helms-training-pyramid/07-测试与遗漏审计.md": {
+          "sha256": "615e744294d8d4c77b9e0922aa22b74bc52ea8d02031054a7acf5511d61eb6ea",
+          "size": 14630
+        },
+        "references/experts/eric-helms-training-pyramid/08-蒸馏项目与专家团扩展报告.md": {
+          "sha256": "383a95a1305e32484bbcb0972e254266a02c90338608af6af0c6cd391c7d0b3d",
+          "size": 6650
+        },
+        "references/experts/eric-helms-training-pyramid/PUBLIC-SOURCE-BOUNDARY.md": {
+          "sha256": "7777c46cf1c957b61995a6df222110310bc62fa65976ddc79a511ade84324d98",
+          "size": 711
+        },
+        "references/experts/eric-helms-training-pyramid/module.json": {
+          "sha256": "dc5e90639052a91b601fcac5f7bbc2eb9582135e01091612844f4a1232bcaa08",
+          "size": 695
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/README.md": {
+          "sha256": "2a0336e9ea7dc5a3b404c903aa859aa23704b8844ab9eb4cd5e2dda9bc1d649d",
+          "size": 677
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/01-训练金字塔与依从性.md": {
+          "sha256": "b59b774ce4ed008346b5422d28ef912b5d585f1020be42ec4202af2a7ba75839",
+          "size": 3403
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/02-训练量与疲劳管理.md": {
+          "sha256": "5609a499387a68c1e147a0cb8614cd54946698feb39c32f09fb94ea4e9a9973a",
+          "size": 3154
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/03-强度频率与RPE-RIR.md": {
+          "sha256": "9859f78f64dcf52c35a83dab225af2731630e53044bcb8b12ea8cdfd661f5099",
+          "size": 3162
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/04-渐进训练年龄与减载.md": {
+          "sha256": "c6c3bfea17b6ccc97573f7ea0e1a470f6bee1d569b745c9b04800c6ef1db10a0",
+          "size": 3097
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/05-周期化减载与比赛峰值.md": {
+          "sha256": "2011b37fd66958cee161c1e68a89f439695b3a9297a4814faf0bd2958e6940e0",
+          "size": 2212
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/06-动作选择与弱点处理.md": {
+          "sha256": "b4c4b066c4fbfe256ed771188054519a1921b73b86eaecd2b2603d5bbddec491",
+          "size": 3032
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/07-休息时间与高密度方法.md": {
+          "sha256": "ef988c42857b08fde5898dd4a9fa5eba6a54cb9d365ac664fe366e4f7dd305c8",
+          "size": 2199
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/08-动作节奏与离心训练.md": {
+          "sha256": "1d1e5e4d0508ac282e38b6725d1c6af4aaa3fcdfd267c82e1789d0bfdf044323",
+          "size": 2131
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/09-快速建计划与自动调节.md": {
+          "sha256": "ce868688495bd77b1c2975a4a5c1608f0f0569b6e99e7a235dc19b942608647f",
+          "size": 2350
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/章节深度蒸馏/10-样例计划与双项目训练.md": {
+          "sha256": "de203b015f606086968cd807f1ffa0abed054eb0b23a8072cfd5f698ce97a083",
+          "size": 2927
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/跨章节决策/力量与肌肥大目标的取舍.md": {
+          "sha256": "5aa3604a553a992c08921938dcf60acd05c17c14103717ab19c6b83da7487c4b",
+          "size": 1176
+        },
+        "references/experts/eric-helms-training-pyramid/knowledge/跨章节决策/训练计划构建与变量调整.md": {
+          "sha256": "274779003eed80d86ff5dc19ba5c0eaba8f50e83a234f07758f2d9f96275039d",
+          "size": 1337
+        },
+        "references/experts/greg-nuckols-strength-periodization/00-蒸馏方案与范围冻结.md": {
+          "sha256": "7a595b343e524867bb0c97b25cec39ea4bed05b53a3eb57bdab5b4b5b164cc2b",
+          "size": 7691
+        },
+        "references/experts/greg-nuckols-strength-periodization/01-来源档与总表.md": {
+          "sha256": "c7a9ddec8769ac99b203be5db43ea2246205767e8061c459c0837fa469de9e90",
+          "size": 5245
+        },
+        "references/experts/greg-nuckols-strength-periodization/02-来源覆盖矩阵.md": {
+          "sha256": "bcd1dbebe9964dbceb6eb1317252881fe20456b9a4bce003b5b8562f2ab2e93c",
+          "size": 2003
+        },
+        "references/experts/greg-nuckols-strength-periodization/03-框架模型与判断方法.md": {
+          "sha256": "66ff61f2e9898df84fc1e35fa5e15b77a1b4da0566a0c5cace4d601a9a0a7c6f",
+          "size": 2299
+        },
+        "references/experts/greg-nuckols-strength-periodization/04-重点问题与信息门槛.md": {
+          "sha256": "ccd14f31accb38194b28e7fb3608292528c617489874e84acc755a5409b5ca92",
+          "size": 1497
+        },
+        "references/experts/greg-nuckols-strength-periodization/05-内部问题映射.md": {
+          "sha256": "9de81c34eb7d563c2e4a10da1981f0f96b683df7da2710bd409805eb5c2223b1",
+          "size": 2046
+        },
+        "references/experts/greg-nuckols-strength-periodization/06-与Eric Helms的职责边界与对话协议.md": {
+          "sha256": "7f556577f8dcc528dc68b49a916673f17f4215d4af62b84f86c4fd6dba8cf13d",
+          "size": 4721
+        },
+        "references/experts/greg-nuckols-strength-periodization/07-测试与遗漏审计.md": {
+          "sha256": "5798bcf02d15ac7da6829b552182c6378fdc128f555b6555907ce9c08430f46e",
+          "size": 2089
+        },
+        "references/experts/greg-nuckols-strength-periodization/PUBLIC-SOURCE-BOUNDARY.md": {
+          "sha256": "77b42eb6d160d73f9232461cbc16116642d786d215cfe98b1a75c5223aa3271f",
+          "size": 742
+        },
+        "references/experts/greg-nuckols-strength-periodization/README.md": {
+          "sha256": "34979d7a7ec2f947897a41d470f820c93000ac120c51c7606a7ce15242244ab1",
+          "size": 2525
+        },
+        "references/experts/greg-nuckols-strength-periodization/module.json": {
+          "sha256": "e5805383121f410185e41d77b553b1c89be63e305dbb5eb81a6b045c2acf4cd2",
+          "size": 727
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/README.md": {
+          "sha256": "faa705c3a2a1f431990e7748689e9ca53ebb9e180cc763d72c5ea7cce421caff",
+          "size": 820
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/01-力量潜力取决于什么与阶段如何换挡.md": {
+          "sha256": "7d7dda9f0e8615abf79081accd4cef438fc7ea3c23ac4a8e613bbd78d8e7e918",
+          "size": 2368
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/02-训练量不是固定靶值而是可检验的剂量.md": {
+          "sha256": "7acf237e29f8e83bcad1fdbb61ffbb7a17854f95d1dd7ede012df6245c93bfe4",
+          "size": 2557
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/03-频率首先是专项练习和疲劳分配工具.md": {
+          "sha256": "d96709e22900603a2a61ca049fcce8fa24dc81349e7b83694178a18e345bc614",
+          "size": 2090
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/04-周期化是组织工具不是神奇模板.md": {
+          "sha256": "1c767db5c198b531d2446df59e62063670996173ae4499415e8d14d484015e7f",
+          "size": 2325
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/05-年度计划应保留方向但随数据改写.md": {
+          "sha256": "2914909e3a134bdad8546021f0d53dd19243d2b40a5fb5c393138b737ba2acc8",
+          "size": 2008
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/06-渐进应由表现和目标共同决定.md": {
+          "sha256": "2999a71299713babfc0aa58a5617547b7051b1e4143502ada30136acc2133c36",
+          "size": 2119
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/07-峰值是暴露适应而非临时制造能力.md": {
+          "sha256": "e25557ed844bc3cc20ff98beb5a5e44d7c9a61ebda67a7d84458182af61b74c9",
+          "size": 1757
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/08-深蹲先按杠杆和控制定位问题.md": {
+          "sha256": "f1d2edf2278718f2e568c5d9fc5051ead0f687f929e8c4a6fdd6fd91322937fa",
+          "size": 1997
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/09-卧推的技术选择服务于稳定与力量方向.md": {
+          "sha256": "54d9c8e71c54b926c736bab839a7a9d4a6e0583d912aac523497067d4ee07ea3",
+          "size": 1888
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/章节深度蒸馏/10-硬拉技术先建立张力和杠铃平衡.md": {
+          "sha256": "9f29f1a78c8cfc175c6411a4128a9730b8c444453c7b8e876d418b7ac763d531",
+          "size": 2014
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/跨文决策/01-不要用单一表现指标替代适应判断.md": {
+          "sha256": "c8ba9f6444b9b94dbce7b4c49b05a8acf5d76fc41bf737041c2a3184ed2fac43",
+          "size": 1661
+        },
+        "references/experts/greg-nuckols-strength-periodization/knowledge/跨文决策/02-变量改变必须是可验证的单次实验.md": {
+          "sha256": "38807313c3210dabec6d31ec34ebb5ed5f7b30ffcb3363c6cad561833e0468fe",
+          "size": 1784
+        },
+        "scripts/select_experts.py": {
+          "sha256": "a9523881610e2feeb644230aa520304e6887ec89e403c791a4649db5d6c67138",
+          "size": 2259
+        },
+        "scripts/validate_expert_library.py": {
+          "sha256": "26e05c04d66f86925a186be30e4c07f031c71a8501e37a2b736f8a95e86828e7",
+          "size": 4642
+        }
+      },
+      "backup": null
+    },
+    "lzheng-nutrition-system": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "7a02fb6ac85917708a4ec21fb7ac190c886ab69291b63cc21440416576b6fb12",
+      "files": {
+        "SKILL.md": {
+          "sha256": "e593611520eeac1b6bbc33960faac16f1e5f6b00507f870687658ede06eeeeec",
+          "size": 3552
+        },
+        "agents/openai.yaml": {
+          "sha256": "94f0e3ce99ef2475b7e4f5419a2da0a27de5c2c39e7ad31f305fae827db0b09c",
+          "size": 322
+        },
+        "assets/examples/nutrition-contract.example.json": {
+          "sha256": "db64f0bc6402ca1a09db7097970b0637c94736cff582aa7dcf68f3908dbdc566",
+          "size": 1287
+        },
+        "references/learning-and-meals.md": {
+          "sha256": "ee4a5167c6ac1969f05669e05f14748a9d251ed69ef733f2fa416269fd823ad0",
+          "size": 2359
+        },
+        "references/nutrition-contract.md": {
+          "sha256": "979310a2fc49d7b5f3a336a45a4a4fc5f2af3e39aa24d25cbb925ed00f2a1f8d",
+          "size": 2475
+        },
+        "scripts/test_nutrition_system.py": {
+          "sha256": "005daad83f07bc0c3a677786108d33b1325b52d49717122da9e08a4b9213b77c",
+          "size": 1399
+        },
+        "scripts/update_planner.py": {
+          "sha256": "2d60f24d6653f19f86bb31d08d04d4537c00e2d53455fa6ea83b7eee03f99503",
+          "size": 2952
+        },
+        "scripts/validate_nutrition_contract.py": {
+          "sha256": "58ba0182450e839874a8da0fb3aa7e033b089e671e573f21aff783168648eb0b",
+          "size": 3566
+        }
+      },
+      "backup": null
+    },
+    "lzheng-training-system": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "95f860079225f757928d973136c850c421cadfb3357ff069a0f1894b121d8533",
+      "files": {
+        "SKILL.md": {
+          "sha256": "34377320cf1d40008eb87b729cff23d01b7396869d058c657ec5e15da5e5369e",
+          "size": 11684
+        },
+        "agents/openai.yaml": {
+          "sha256": "315cbf3f99a78b5ad5c6c899edb6f28ca5e63e0a1527ef623d84076217b2e1ca",
+          "size": 344
+        },
+        "assets/knowledge-pack-manifest.schema.json": {
+          "sha256": "c41a9294d429277a2ebebf415b6bfeff730ba75ac14a0d6ca527dfed05855c15",
+          "size": 365
+        },
+        "references/handoff-schema.md": {
+          "sha256": "fc5e5f0d397eb952986fae031b8d6d2b840cdb9435a7d2bdb24ec0042b328bd7",
+          "size": 2848
+        },
+        "references/html-template-contract.md": {
+          "sha256": "bee20cfce1c49a3357f31f21ac25c106ee13a67c18ff15dac58f91325b0902d0",
+          "size": 2696
+        },
+        "references/system-contract.md": {
+          "sha256": "cdd5256638a16f77032f3a24038026f3b6df55bcfdb8b629c6b81f3754898ed0",
+          "size": 3649
+        },
+        "references/training-progression-protocol.md": {
+          "sha256": "d4806f0f40f3453f396d457586871c39ecd5ca03f8ddaef13eada8a3d19a25e8",
+          "size": 20880
+        },
+        "scripts/Process-LzhengHandoffs.py": {
+          "sha256": "4d4a2de8aacdcd68d9ca7dc009ea8a60b4b45a524cfcfe8a6fb35d0c592e2376",
+          "size": 10193
+        },
+        "scripts/Test-LzhengTrainingSystemInspectReadOnly.py": {
+          "sha256": "1b8192cd3fefe3a6f6ca3fb24d8568fb835fc6172281140cb827c424c867f7c5",
+          "size": 2921
+        },
+        "scripts/Test-LzhengTrainingSystemPortability.py": {
+          "sha256": "1e4b4be6dbd42be6790b596e0de72c778117b39f10da53b339f2877fed38f706",
+          "size": 3516
+        },
+        "scripts/lzheng_training_system.py": {
+          "sha256": "e005ca7769ce81d782ef4e8dbd3c59972cdeb7643be1720de90ab553cb430fc5",
+          "size": 23179
+        },
+        "scripts/validate_ui_contract.py": {
+          "sha256": "061a8f1afda2b1dc023fe14f996cc0f5d7a309b548d5cf3768933536b88501f0",
+          "size": 5329
+        }
+      },
+      "backup": null
+    },
+    "lzheng-fitness-workbench-builder": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "b4c31f38e449a732e77bd4de94dc575b3ced6b1b9496980ddab72cc36ce4cb00",
+      "files": {
+        "SKILL.md": {
+          "sha256": "707481fc88902e420413f7da05796e38a839b77af3263ddbd881b7ee0fc835ec",
+          "size": 17444
+        },
+        "agents/openai.yaml": {
+          "sha256": "ad736d94c865d3e513bb110a4ec4a1e68058170578d28ae4a620aae6c84add59",
+          "size": 279
+        },
+        "assets/presentation-provenance.json": {
+          "sha256": "869dfc5f84d68ff118842673a9414e03b3868316fc8d4e63a4d3da3c34385309",
+          "size": 647
+        },
+        "assets/ui-history.json": {
+          "sha256": "f6f10443877863ae75dac6749055ce891ba51fe6a16926bcb19b3922149518fa",
+          "size": 1440
+        },
+        "assets/workbench-template.html": {
+          "sha256": "2ef8ce059a0b5edb0077463b0076a48bcc1e36ef658f4541cba969afb587a592",
+          "size": 849427
+        },
+        "assets/backgrounds/garou-cosmic-crouch.png": {
+          "sha256": "94beb17286c805f338367153704a9feb4cae2ab338034f6788ee5a8800cce465",
+          "size": 2805522
+        },
+        "assets/backgrounds/garou-landscape.png": {
+          "sha256": "7c68df17419fbd487702ac0fb8a1210f6d054013fe93f46e38cd5af47d77c32a",
+          "size": 2284466
+        },
+        "assets/backgrounds/garou-portrait.png": {
+          "sha256": "89b759368d6510c0ec543ab91e444a022b9abe1c52e1466131d5bf25abbbe45d",
+          "size": 2698608
+        },
+        "assets/backgrounds/workbench-background-mobile.mp4": {
+          "sha256": "e3a7ab1555c5d1029dd2c28d1f1ec3734c0dd36454de8f70339c461b35570574",
+          "size": 363941
+        },
+        "assets/backgrounds/workbench-background.mp4": {
+          "sha256": "3445c95d2e44a83657256ad3d91e44c1d074a343b0b45782e683001fe4d64142",
+          "size": 14060478
+        },
+        "assets/backgrounds/workbench-background.png": {
+          "sha256": "507da25c083bcd84e3b4265260b392c7025b055472114dafe6d7b5206610a2ee",
+          "size": 1705216
+        },
+        "assets/backgrounds/workbench-background.webp": {
+          "sha256": "25b498dc35a5bb18c21881cd4a893e2b4fc284e94171050ddd7ad686bfaae117",
+          "size": 73164
+        },
+        "assets/examples/cloudbase-release.example.json": {
+          "sha256": "29dff98108e3afda06e5c5dadff67833778ff1f3f75c296a53e2e6d0e6cc27e6",
+          "size": 490
+        },
+        "assets/examples/notion-data.example.json": {
+          "sha256": "b1a7ffae6d16ef5952a10a68c1a119f8f36d1ac88222509f0ef0e4c3028aa0ae",
+          "size": 807
+        },
+        "assets/examples/plan-template-v01.json": {
+          "sha256": "e61b838283a11a2fafbad71d7c2840d77597e98aeebf97c2abcb4977f7a9b6e3",
+          "size": 8704
+        },
+        "references/background-replacement.md": {
+          "sha256": "06148ebfe04a96682a77e8d7299ad059559a74db9db227322e59865b14b60341",
+          "size": 3435
+        },
+        "references/cloudbase-publishing.md": {
+          "sha256": "aaec405d7759bba2bbdd215a9a3484355eeed95cbfedb6a32bb718fb69ec3bd4",
+          "size": 3071
+        },
+        "references/input-contract.md": {
+          "sha256": "fe480a304387095c639b36812ef9fd6cc238fab46d44ec9a34d93de205f8c3b5",
+          "size": 8329
+        },
+        "references/migration-and-release.md": {
+          "sha256": "6996f9eb6769ee98ff11ab9077e6c1072ed46d132426d58fd8101240e0bb7589",
+          "size": 6677
+        },
+        "references/path-portability-repair.md": {
+          "sha256": "6e209730d4fdd17518fe10afc414b9a9d5c87b7195c10a02c0dd942e7897fe32",
+          "size": 13078
+        },
+        "references/ui-upgrade.md": {
+          "sha256": "2960f7d207c7ec7ccb2413d0273b4497473074a704af6560d7c7f450d0fa14dc",
+          "size": 6433
+        },
+        "references/visual-contract.md": {
+          "sha256": "3aea7fba6ed82dd2e7722b31e8d01b8d710b8ea0ae6d69a783a1b9918eb4f8f6",
+          "size": 2861
+        },
+        "scripts/Adapt-PlanContract.py": {
+          "sha256": "dca36188f9c1805a49d1ccc91d72009329394b90a7e17b052c0b5e69bd092524",
+          "size": 5731
+        },
+        "scripts/Build-FitnessWorkbenchData.py": {
+          "sha256": "8ca3989e23e518405830d8ad57539b5bcea41e15dbcf247f83738ec147ffd4ad",
+          "size": 108108
+        },
+        "scripts/Check-FitnessWorkbench.py": {
+          "sha256": "05600fc0628a1163c364c46730f8af2e7e6523e6e5d39028cc147503a9b2271b",
+          "size": 36407
+        },
+        "scripts/Check-FitnessWorkbenchBrowser.cjs": {
+          "sha256": "15d90f3cd64108ccdbad4c0e47d4930e993cacfbb91620507b1a4d77f61a1faf",
+          "size": 2401
+        },
+        "scripts/Deploy-FitnessWorkbenchCloudBase.py": {
+          "sha256": "b30fcc775bd46c6f1dd68028ae9382c58f252adf95a47abc279dbaef59a765bd",
+          "size": 13811
+        },
+        "scripts/Deploy-FitnessWorkbenchCloudBaseEncrypted.py": {
+          "sha256": "8bd216a7dfc2c1cd83c1a9b340571f968e98164d3a835e971eb0f68254f143b4",
+          "size": 16173
+        },
+        "scripts/Deploy-FitnessWorkbenchCloudBasePublicPersonal.py": {
+          "sha256": "313832f10eaa701cdaac5e610b9420f9fbe0d5c29a7292a9e3997d107fe7a6be",
+          "size": 10333
+        },
+        "scripts/Initialize-FitnessWorkbench.py": {
+          "sha256": "dffeb066c079b7453de220ee99b42987ca1653147645aa955fbab463e3a3ff7e",
+          "size": 14959
+        },
+        "scripts/Inspect-FitnessWorkbench.py": {
+          "sha256": "469eeef56269eb4644b9635427c9e5275855de893638d198e8e3309d5f42a894",
+          "size": 7613
+        },
+        "scripts/Migrate-FitnessWorkbenchSchema.py": {
+          "sha256": "dcf804453ffda4d241161386a38e4de975715a94344abae0acfb621515da23d7",
+          "size": 1997
+        },
+        "scripts/Prepare-FitnessWorkbenchEncryptedRelease.py": {
+          "sha256": "8a3272dff3654b2ba39a1ec99e97011a11d0386cae74567bc621396f5aea9343",
+          "size": 23023
+        },
+        "scripts/Prepare-FitnessWorkbenchPublicPersonalRelease.py": {
+          "sha256": "72a41b3cd99637f998703640dc36b5d32bfcf3379c055d5bd1c9ea94123948e0",
+          "size": 11035
+        },
+        "scripts/Prepare-FitnessWorkbenchRelease.py": {
+          "sha256": "a34e8b4c96b6a5b592169475b2ade08418a05534228699bb782980102e590e79",
+          "size": 25020
+        },
+        "scripts/Publish-FitnessWorkbenchCloudBase.py": {
+          "sha256": "4c068262451560dbcc9c8281b4927dc4ead8ed2ea19c3ae47ec70f988d385305",
+          "size": 13248
+        },
+        "scripts/Publish-FitnessWorkbenchCloudBasePrivate.py": {
+          "sha256": "6ea9d8b99a59def1ea8211807b4f647ad16c8797eaf113bfec0c3bdf6268b80b",
+          "size": 14645
+        },
+        "scripts/Publish-FitnessWorkbenchCloudBasePublicPersonal.py": {
+          "sha256": "47f4a3570848e74b1f641c970537051604947fe9b9e59aa31a988fdda6f989a8",
+          "size": 10180
+        },
+        "scripts/Refresh-FitnessWorkbench.py": {
+          "sha256": "84065b5f5f78de92e41c7a299a672127a1b9af3546e546e63f48e4b34fb7ca55",
+          "size": 35770
+        },
+        "scripts/Refresh-FitnessWorkbenchTemplate.py": {
+          "sha256": "646070f365e80c571c31c059673f3dff407fcd97b5aa05c0935af62a1bf6da6a",
+          "size": 9402
+        },
+        "scripts/Replace-FitnessWorkbenchBackground.py": {
+          "sha256": "ae5f2999f13cf3675c11bc40fbb947c938d523088e67530ee29a35a7e5b73692",
+          "size": 9945
+        },
+        "scripts/Test-FitnessWorkbenchBackgroundReplacement.py": {
+          "sha256": "5843ff20f573f85f67f5cf871d4bf438ef84d6c24cf06a14fcb7edba99b4cf26",
+          "size": 8473
+        },
+        "scripts/Test-FitnessWorkbenchCalendar.py": {
+          "sha256": "f480b535e97b37c464e66da9bcf336c49dc7db38d87948af39f3fbb7522c8298",
+          "size": 3532
+        },
+        "scripts/Test-FitnessWorkbenchCheckCliForwarding.py": {
+          "sha256": "6b333cc45125b7768c6657412f9e5a34371d5fb2c664171e2e989655d425a3af",
+          "size": 2777
+        },
+        "scripts/Test-FitnessWorkbenchCloudBasePrivatePublish.py": {
+          "sha256": "acac707b38c4565bb1bc4d567d17fa73036335c936bd40831c50187beb2d7267",
+          "size": 9208
+        },
+        "scripts/Test-FitnessWorkbenchCloudBaseRelease.py": {
+          "sha256": "ed676e22456b06d63d91bcee1328bdbab9c93a99996655dc4e18db9219a3322b",
+          "size": 14777
+        },
+        "scripts/Test-FitnessWorkbenchDataOnlyRefresh.py": {
+          "sha256": "5185e88611d2a1bf397b94f4425ebff4df038e1aca585a43cb13b80bc96733ac",
+          "size": 5165
+        },
+        "scripts/Test-FitnessWorkbenchEncryptedRelease.py": {
+          "sha256": "4d5cd3a812bc334fd4e90dd1ac85dd8c5f23888b2fd5b90e0e44e11d0aae23ba",
+          "size": 11018
+        },
+        "scripts/Test-FitnessWorkbenchIntakeRefresh.py": {
+          "sha256": "41a4d9d98b44255e11e07d0f79513f53b2300417e1f95af371b0d06977a23b70",
+          "size": 2622
+        },
+        "scripts/Test-FitnessWorkbenchMainLiftRoles.py": {
+          "sha256": "09f5ec7e608405ea0f99e76d77db757707ab723fa9229ecd2a42fab67c800821",
+          "size": 4273
+        },
+        "scripts/Test-FitnessWorkbenchNotionSync.py": {
+          "sha256": "f50fbfef544c03d4e587690606a884048f4a83c2bd7073506dbca68dd48e2064",
+          "size": 12556
+        },
+        "scripts/Test-FitnessWorkbenchOnboarding.py": {
+          "sha256": "1a99a3e562a229fe28e6cef130e07502461821b0dc22b3ab3b8cffda152d8fb1",
+          "size": 2192
+        },
+        "scripts/Test-FitnessWorkbenchPortability.py": {
+          "sha256": "225f0ec3c1aee99d258090ae91f35525ebf2a7be6c42e457cff74ba71d2531d4",
+          "size": 7834
+        },
+        "scripts/Test-FitnessWorkbenchPublicPersonalRelease.py": {
+          "sha256": "89d81c2f5e766dd652077bc3221fbbe41bebcd6d8d481bfbc414a8d9f9a1721b",
+          "size": 15609
+        },
+        "scripts/Test-FitnessWorkbenchRefresh.py": {
+          "sha256": "0f14ab3ba4af2f3d1b47b5d5c68e662cdb801591e7e26e9185b5ea5f9b58ff25",
+          "size": 26420
+        },
+        "scripts/Test-FitnessWorkbenchReleaseSafety.py": {
+          "sha256": "e0a82e9d3ba3f327cda9e46103b06525b8e1dd804256603bc4139a3630ed5209",
+          "size": 20610
+        },
+        "scripts/Test-FitnessWorkbenchReviewProjection.py": {
+          "sha256": "dba75328dde2f821eb8b2803569c01788fdfaac70a6e44dd0030d3f6e236a276",
+          "size": 2601
+        },
+        "scripts/Test-FitnessWorkbenchTrainingSnapshot.py": {
+          "sha256": "40c9309f518a41f91ed73932a798a011b4eb1216f0442a6803d260342dce7ac3",
+          "size": 4465
+        },
+        "scripts/Test-FitnessWorkbenchUiUpgrade.py": {
+          "sha256": "9878dc13a54c9410261cc73499aa50944109b2fb6099bc1cb5650275a8522934",
+          "size": 10855
+        },
+        "scripts/Test-FitnessWorkbenchWeekTransition.py": {
+          "sha256": "feef25528d7bbb6d90ee8a85a63d9ebf1404bd5fb989212cbcfc9337f36aa136",
+          "size": 4577
+        },
+        "scripts/Upgrade-FitnessWorkbenchUi.py": {
+          "sha256": "3216872d0da5dfc5a3569fc4290496149d0d6be84b8cabfe31d1e2897af2286f",
+          "size": 11874
+        },
+        "scripts/Validate-FitnessWorkbenchSkill.py": {
+          "sha256": "1d846f216144275f6bc5b599cb5191230d6129da4887430b33465b3a31138b88",
+          "size": 13908
+        },
+        "scripts/Verify-FitnessWorkbenchCloudBase.py": {
+          "sha256": "e90976e521479fc2415ebfaee56ac035b29ffeeb9aaa52f4e55566c1e56a9689",
+          "size": 18359
+        },
+        "scripts/Verify-FitnessWorkbenchCloudBaseEncrypted.py": {
+          "sha256": "78615314ce6c0069cb21aee3adcc41783cd36c9cb63f4caed6983c23b76419d7",
+          "size": 5878
+        },
+        "scripts/Verify-FitnessWorkbenchCloudBasePublicPersonal.py": {
+          "sha256": "e7a21241644836140447ae9597db3f29f44d32695bee436b0d5e4de97cf6e6fb",
+          "size": 3859
+        },
+        "scripts/training_snapshot.py": {
+          "sha256": "ab6921623042675b0acafdd8575c1b8e46192cefc97bba32b826e06074081f47",
+          "size": 5319
+        },
+        "scripts/workbench_browser_navigation.cjs": {
+          "sha256": "7b2ce85b2a2cf25e3688547887a141d42be143a96225f2671e80502ef2e06932",
+          "size": 803
+        },
+        "scripts/workbench_extras.py": {
+          "sha256": "c167fa7e11713560fd1e1be44d6b9122d35aae8b451b5827bf7ed3e0760582c9",
+          "size": 563
+        },
+        "scripts/workbench_ui.py": {
+          "sha256": "9ff86e23222ca2ee5ad7e36dadf9046bf33a424349e8e9c8dc68508e0a3eef69",
+          "size": 4672
+        }
+      },
+      "backup": null
+    },
+    "lzheng-video-learning": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "b95b4807e1ace5b0ebeacb48efd6ac993cbb59f5c2a0faadb5016538abca2680",
+      "files": {
+        "SKILL.md": {
+          "sha256": "8677ac1aa1b8238b794df253b907ef50316d5f6ae33eb95ae4ee0502df1eedd8",
+          "size": 3942
+        },
+        "requirements.txt": {
+          "sha256": "c40cbfdbe203fa3b69e006cc51b58b3c3efb890546076d779ad1ded83785a2bf",
+          "size": 43
+        },
+        "agents/openai.yaml": {
+          "sha256": "877f0049e8bd0e0bb1257353e9d735ac46694cb0f2c41113f8ac60e628c1c3c3",
+          "size": 325
+        },
+        "scripts/pipeline.py": {
+          "sha256": "5591f1fda1fd60a75610ebfbda390cf15aa92c4fdd213f5e6bb29ff5d75d083e",
+          "size": 11450
+        },
+        "scripts/question_tools.py": {
+          "sha256": "bb9c5b862103648d64b08b40b9560b7edb06895c1c8fdcc7eae7f558da4e6bf5",
+          "size": 8868
+        },
+        "scripts/video_learning.py": {
+          "sha256": "f6b6a589875ec30b2beff85f29afffd546af0f67803b80b47edb205072f27852",
+          "size": 9063
+        }
+      },
+      "backup": null
+    },
+    "douyin-question-distiller": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "123aaab54619fa3fde16a99763e9ec4d53eeb7aeb6d012687d3a9b22afa0a36c",
+      "files": {
+        "SKILL.md": {
+          "sha256": "d9d49e061498ec8e13ed46d67ca59a883297a27b2ea353239904fa7c65a1616b",
+          "size": 3725
+        },
+        "agents/openai.yaml": {
+          "sha256": "c9527938563bf89d4c32602cd70c500788a4d6cc11d461bbf162aefb91846ae7",
+          "size": 266
+        },
+        "references/report.md": {
+          "sha256": "adabb33fe298d6fbeb7e1e17dc2fea13b2b8173accac5166fa783bb5b6309e01",
+          "size": 1382
+        },
+        "scripts/distill_report.py": {
+          "sha256": "d9beeae7f316c2fd9b6d802cc85734cd6b2f1aedfe6cba05e0a6bfd2a66d3f82",
+          "size": 5484
+        },
+        "scripts/test_distill_report.py": {
+          "sha256": "e1bac5fe3aa0af1b80720b8e847019b8d847afff81f34df78640baa8c0347cff",
+          "size": 2187
+        }
+      },
+      "backup": null
+    },
+    "lzheng-video-lessons": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "3ef49e3bce31e6d0f4986333942d0bf40f1ac2786d8833326a0be0603de4a38c",
+      "files": {
+        "SKILL.md": {
+          "sha256": "6a0f1e3bc12f17d2d4d61bbd1c59dc396bfb9c1fc0d0343da64972610647ad13",
+          "size": 4255
+        },
+        "agents/openai.yaml": {
+          "sha256": "60bf6839a2e9418eaece8088e99a9c39c70eeb5235e842d1f80396f041d33f0f",
+          "size": 273
+        },
+        "assets/example-lesson.json": {
+          "sha256": "da57f210eb19293c365959a72ad4f3c264ed30e375370ea810890d5e6e250a0e",
+          "size": 2518
+        },
+        "assets/integration.html": {
+          "sha256": "dc9e3b14f25158855869130bfe12d37e4b0b21fa0b95fe8382e3ecf8596dcb99",
+          "size": 2502
+        },
+        "assets/lesson.html": {
+          "sha256": "a15254c5d2173bad4231650e6d0330d4031d4589eb7f17b2e9f8bce7c9551cc7",
+          "size": 23071
+        },
+        "references/integration-release.md": {
+          "sha256": "704b0250e3012e804bb520f51bb8bf3f8329bbe9a1b210bc1ebb68f7a368cb29",
+          "size": 2167
+        },
+        "references/lesson-contract.md": {
+          "sha256": "0e434ef255c6482baaee9ee3b7961acfe252a46862bc33041cda3c2cb713468c",
+          "size": 1561
+        },
+        "scripts/lesson.py": {
+          "sha256": "49e9775ae1c47bb62b025194e5545467f411d45dae32ae45d72650e9c93f97ee",
+          "size": 11519
+        }
+      },
+      "backup": null
+    },
+    "lzheng-knowledge-library": {
+      "installed_at": "2026-12-19T15:58:02+00:00",
+      "manifest_sha256": "6a4ed75f75041bd158ea090c27a8e2417e5bb9a89f3d3b9eb1565d7739ec9af1",
+      "files": {
+        "SKILL.md": {
+          "sha256": "c706e408059aafc7a5afcdad1cc5773df9237ba43afb944e3b9dab040f4770da",
+          "size": 1829
+        },
+        "agents/openai.yaml": {
+          "sha256": "221108d29a5b0723d2669a14e7b6f4ee721ced1808b36a4189f242b65abfe6f7",
+          "size": 352
+        },
+        "assets/example-knowledge.json": {
+          "sha256": "bdcae46af37370d5741644b105cbd83ef0520d8ad0d561d3c6fed7f2da170e49",
+          "size": 13932
+        },
+        "scripts/publish_knowledge.py": {
+          "sha256": "8d7ea8a194cb3e4a0a97fa1a6670a82bce3e67b5c15ae243788c83da5436b0ed",
+          "size": 3058
+        }
+      },
+      "backup": null
+    }
+  },
+  "updated_at": "2026-12-19T15:58:02+00:00",
+  "source_version": "3.5.0"
+}
